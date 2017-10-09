@@ -35,3 +35,4 @@ There are two shortcut signatures:
   No arguments will be passed to the predicate.
   If it returns true, then the invariant passes.
   If it returns any other value, then the invariant fails.
+  The predicate function's name will be used as the _message_ on the report.
