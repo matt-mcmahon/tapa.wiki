@@ -1,3 +1,5 @@
+`invariant :: Object|String|Function -> Invariant`
+
 An *Invariant* is an object with one or more of the following properties.
 
 * `message` _string_: a description of the invariant being tested.
@@ -19,8 +21,6 @@ and will compare it to _expected_, pass it as the actual value to _predicate_, e
 
 
 ## Signature
-
-`invariant :: Object|String|Function -> Invariant`
 
 The `invariant` function takes an object that defines the conditions that must hold for the invariant to pass.
 There are two shortcut signatures:
