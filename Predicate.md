@@ -1,4 +1,4 @@
-`Predicate :: [Expected], [Actual] => True|Any`
+`Predicate :: [Expected], [Actual] => True|Error|Any`
 
 A _predicate_ is a function that takes one or more arguments and returns **true** if some condition holds, and **false** if it doesn't.
 When given as a property of an [[Invariant]], Tapas will handle a predicate function intelligently:
