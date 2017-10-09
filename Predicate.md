@@ -1,27 +1,26 @@
 `Predicate :: [Expected, ] [Actual] => True|Any`
 
 A predicate is a function that takes one or more arguments and returns **true** if some condition holds, and **false** if it doesn't.
-Tapas will automatically pass the _expected_ and _actual_ values (in that order, if they're both defined),
-the _actual_ value (if it's defined),
-or nothing as arguments when invoking the predicate function.
-
-and it will be counted as a passing test.
-If your predicate returns _anything other than `true`_, 
-Tapas will count the invariant as a failing test and will print details about the returned value in the report.
-
-The properties you include in your invariant can change how the predicate function is invoked.
+When given as a property of an [[Invariant]], Tapas will handle a predicate function intelligently:
 
 - `predicate(expected, actual)`: 
-  if both an _expected_ and _actual_ value exist, 
-  then Tapas will pass these values (in that order) to your predicate function.
+  If the invariant has both an _expected_ and _actual_ property, 
+  Tapas will pass these arguments to the predicate function in that order.
 
 - `predicate(actual)`: 
-  if only the _actual_ value exists,
-  then Tapas will pass that value as the only argument to the predicate function.
+  If the invariant has only _actual_ value, 
+  Tapas will pass the actual value as the only argument to the predicate.
 
 - `predicate()`: 
-  if neither _expected_ nor _actual_ exist,
-  then Tapas will execute your predicate function without any arguments.
+  If neither an expected or actual property is present,
+  Tapas will invoke the predicate without passing in any arguments.
 
-Finally, if your predicate _throws_ or returns an _Error_ object,
-the invariant will fail, and Tapas will include the Error's details in the report.
+
+## Return Value
+
+If your predicate returns _anything other than `true`_, 
+then Tapas will count the invariant as a failing test.
+
+Finally, if your predicate `throws` or returns an _Error_,
+the invariant will fail, 
+and Tapas will include the Error's details in the report.
