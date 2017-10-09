@@ -4,5 +4,5 @@ In **Node**, *tapas* are functional unit-tests that combine to make robust frame
 # Important!
 This framework is experimental.
 It's not currently in a state that's usable by other modules.
-I encourage you to fork this module, check-out the code, and provide feedback on what I'm doing,
+I encourage you to read the wiki, fork the module, examine the code, and provide feedback on what I'm doing,
 but it's not (yet) in a state where you can use it to unit-test your own modules.
