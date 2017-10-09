@@ -57,7 +57,7 @@ It takes a string _description_ of what's being tested,
 a function that implements the plan, 
 and returns an `iterable` of type Plan, which is a list of each invariant in the implementation function.
 
-[assert]: ./Assert.md
+[assert]: ./Assert
 [invariant]: ./Invariant.md
 [environment]: ./Environment.md
 [future]: ./Future.md
