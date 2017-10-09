@@ -2,9 +2,10 @@ An *Invariant* is an object with one or more of the following properties:
 
 * `message` _string_: a description of the invariant being tested.
 * `predicate` _function_: a function that returns `true` if the invariant holds.
-  It will be given one or two arguments,
-  depending on if the _expected_, and _actual_ values are defined.
-  For example, `predicate(expected, actual)`, `predicate(actual)`, or just `predicate()`.
+  It will be passed to two arguments, `predicate(expected, actual)`, 
+  if both the _expected_ and _actual_ values are defined;
+  one argument, `predicate(actual)`, if only _actual_ is defined;
+  and no arguments, `predicate()`, if neither _expected_ or _actual_ are defined.
   
 * `actual` _any_: the actual value being tested. 
   This value is treated literally, and can be any valid JavaScript value including `undefined`.
