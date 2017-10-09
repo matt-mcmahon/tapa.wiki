@@ -46,7 +46,20 @@ There are two shortcut signatures:
 
 ## Predicates
 
-The predicate function will be invoked with two arguments, `predicate(expected, actual)`,
-if both the _expected_ and _actual_ values are defined for this invariant;
-one argument, `predicate(actual)`, if only _actual_ is defined;
-or no arguments, `predicate()`, if neither _expected_ or _actual_ are defined.
+A predicate is a function that should return either **true** or **false**.
+If your predicate returns `true`, Tapas will count the invariant as a passing test.
+If your predicate returns _anything other than `true`_, Tapas will count the invariant as failing.
+
+The properties you include in your invariant can change how the predicate function is invoked.
+
+- `predicate(expected, actual)`: 
+  if both an _expected_ and _actual_ value exist, 
+  then Tapas will pass these values (in that order) to your predicate function.
+
+- `predicate(actual)`: 
+  if only the _actual_ value exists,
+  then Tapas will pass that value as the only argument to the predicate function.
+
+- `predicate()`: 
+  if neither _expected_ nor _actual_ exist,
+  then Tapas will execute your predicate function without any arguments.
