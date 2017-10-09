@@ -1,1 +1,0 @@
-The _Expected Value_ is the value you expect your [[Actual]] expression to have.
