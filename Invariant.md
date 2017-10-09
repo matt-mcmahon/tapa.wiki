@@ -15,9 +15,18 @@ An *Invariant* is an object with one or more of the following properties.
   in that order.
 
 Properties are considered to exist if the object's `hasOwnProperty(propertyName)` method returns true.
-This means that given the expression `invariant({ actual: undefined })`,
-Tapas will consider `undefined` to be the literal value of _actual_, 
-and will compare it to _expected_, pass it as the actual value to _predicate_, etc.
+For example, the following Invariant holds if `somefunc()` returns `undefined`:
+
+```js
+invariant({ 
+  actual: somefunc(), 
+  expected: undefined
+})
+```
+
+Tapas will consider `undefined` to be the literal value of _expected_, 
+and will compare _actual_ to `undefined`, 
+and would have passed `undefined` as the first argument if a predicate were assigned.
 
 
 ## Signature
