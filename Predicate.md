@@ -5,15 +5,15 @@ When given as a property of an [[Invariant]], Tapa will handle a predicate funct
 
 - **`predicate(expected, actual)`**
   if the invariant has both an _expected_ and _actual_ property, 
-  Tapas will pass these arguments to the predicate function in that order.
+  Tapa will pass these arguments to the predicate function in that order.
 
 - **`predicate(actual)`**
   if the invariant has only an _actual_ value,
-  Tapas will pass that value as the only argument to the predicate.
+  Tapa will pass that value as the only argument to the predicate.
 
 - **`predicate()`**
   if neither an expected or actual property is present,
-  Tapas will invoke the predicate without passing in any arguments.
+  Tapa will invoke the predicate without passing in any arguments.
 
 
 ## Explicit and Implicit Predicates
@@ -51,4 +51,4 @@ Tapa is smart enough to guess your intention in these two cases:
 If your predicate returns _anything other than **true**_, 
 then Tapa will count the invariant as a failing test.
 If your predicate functions `throws` or returns an _Error_ object,
-the invariant will fail and Tapas will print the Error _message_ and _stack_ as part of it's report.
+the invariant will fail and Tapa will print the Error _message_ and _stack_ as part of it's report.
