@@ -5,12 +5,7 @@ An *Invariant* is an object with one or more of the following properties.
 * `predicate` _function_: a function that should return `true` if the invariant holds.
   If any value other than `true` is returned, Tapa will assume that the invariant failed.
   For example, if your predicate function returns `1`, Tapa will report that the invariant failed.
-
-  The predicate function will be invoked with two arguments, `predicate(expected, actual)`,
-  if both the _expected_ and _actual_ values are defined for this invariant;
-  one argument, `predicate(actual)`, if only _actual_ is defined;
-  or no arguments, `predicate()`, if neither _expected_ or _actual_ are defined.
-  
+ 
 * `actual` _any_: the actual value being tested. 
   This value is treated literally, and can be any valid JavaScript value including `undefined`.
   If an **expected** value is given, but not a **predicate**, 
@@ -29,7 +24,7 @@ Tapas will consider `undefined` to be the literal value of `actual`,
 and will compare it to `expected` and/or pass it to the predicate pass it to the `predicate` function.
 
 
-# Signature
+## Signature
 
 `invariant :: Object|String|Function -> Invariant`
 
@@ -47,3 +42,11 @@ There are two shortcut signatures:
   If it returns true, then the invariant passes.
   If it returns any other value, then the invariant fails.
   The predicate function's name will be used as the _message_ on the report.
+
+
+## Predicates
+
+The predicate function will be invoked with two arguments, `predicate(expected, actual)`,
+if both the _expected_ and _actual_ values are defined for this invariant;
+one argument, `predicate(actual)`, if only _actual_ is defined;
+or no arguments, `predicate()`, if neither _expected_ or _actual_ are defined.
