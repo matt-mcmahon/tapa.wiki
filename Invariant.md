@@ -43,6 +43,8 @@ There are two shortcut signatures:
 
 ## Predicates
 
+`Predicate :: [Expected, ] [Actual] => True|Error`
+
 A predicate is a function that should return **true** if the invariant holds.
 If your predicate returns `true`, Tapas will count the invariant as a passing test.
 If your predicate returns _anything other than `true`_, Tapas will count the invariant as failing.
