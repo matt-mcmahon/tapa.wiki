@@ -15,13 +15,13 @@ An *Invariant* is an object with one or more of the following properties.
 * `expected` _any_: the expected value being tested.
   If you define an **expected** value you _must_ also define an **actual** value.
   If you define a **predicate**, 
-  the expected and actual values will be passed as arguments to the predicate, 
+  the _expected_ and _actual_ values will be passed as arguments to the _predicate_, 
   in that order.
 
 Properties are considered to exist if the object's `hasOwnProperty(propertyName)` method returns true.
-This means that given `invariant({ actual: undefined })`,
+This means that given the expression `invariant({ actual: undefined })`,
 Tapas will consider `undefined` to be the literal value of _actual_, 
-and will compare it to _expected_ and/or pass it to the _predicate_ function.
+and will compare it to _expected_, pass it as the actual value to _predicate_, etc.
 
 
 ## Signature
