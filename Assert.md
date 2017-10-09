@@ -1,1 +1,0 @@
-Assert is a function that translates an [Invariant] block into a structure that can be evaluated at a later time to test if that invariant holds.
