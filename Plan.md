@@ -50,15 +50,12 @@ and return a JSON-compatible object that can be stored, printed to standard out,
 Plan has the following type signature:
 
 ```
-Plan :: Iterable, String, Function -> Iterable, Future
+Plan.of :: String, Function -> Plan
 ```
 
-It takes an optional [iterable], such as an Array to serve as the Plan's _environment_;
-an option string _description_ of what's being tested;
-and a required function, which adds one or more _assertions_ to the environment.
+It an optional string _description_ of what's being tested, and a required function that implements your plan.
 
-It returns a new `iterable` of the same type, which contains the new environment,
-and a [future] which can be run to execute the plan.
+It returns a new `iterable` of the type Plan, which is a list of each invariant you defined.
 
 [assert]: ./Assert.md
 [invariant]: ./Invariant.md
