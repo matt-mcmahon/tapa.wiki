@@ -9,22 +9,22 @@ When given as a property of an [[Invariant]], Tapa will handle a predicate funct
 
 - **`predicate(actual)`**
   if the invariant has only an _actual_ value,
-  Tapas will pass the actual value as the only argument to the predicate.
+  Tapas will pass that value as the only argument to the predicate.
 
 - **`predicate()`**
   if neither an expected or actual property is present,
   Tapas will invoke the predicate without passing in any arguments.
 
 
-## Explicit or Implicit
+## Explicit and Implicit Predicates
 
-If you explicitly define a predicate function to an invariant's `predicate` property,
-Tapa will always use that predicate to determine if the invariant holds.
-You may also omit the predicate and let Tapa determine it automatically depending on if you've assigned an _actual_ value, or an _actual_ and _expected_ value.
+If you don't assign a predicate property to an Invariant,
+Tapa is smart enough to guess your intention in most cases.
 
 If you assign both an _actual_ and _expected_ value, 
-Tapa will compare them using [Ramda's _equals_ algorithm](http://ramdajs.com/docs/#equals). 
-For example, the following invariant will pass because the actual and expected arrays are equivalent:
+Tapa will assume you want to make sure these two values are equivalent,
+and it will compare them using [Ramda's _equals_ algorithm](http://ramdajs.com/docs/#equals).
+For example, the following invariant will pass because the two arrays are equivalent:
 
 ```
 Invariant.of({ 
@@ -34,7 +34,7 @@ Invariant.of({
 ```
 
 If your assign only an _actual_ value (and not an _expected_ value or a _predicate_),
-then the invariant will pass if as long as the actual value is [[something]].
+then Tapa will assume that you just want to make sure the value is [[something]] rather than nothing.
 
 
 ## Return Value
