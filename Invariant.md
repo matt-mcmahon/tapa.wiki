@@ -2,13 +2,13 @@
 
 An *Invariant* is an object with one or more of the following properties.
 
-* `message` _string_: a description of the invariant being tested.
+* **message**, _string_: a description of the invariant being tested.
 
-* [[predicate]] _function_: a function that returns `true` if the invariant holds.
+* **[[predicate]]**, _function_: a function that returns `true` if the invariant holds.
  
-* [[actual]] _any_: the actual value being tested.
+* **[[actual]]**, _any_: the actual value being tested.
 
-* `expected` _any_: the expected value being tested.
+* **[[expected]]**, _any_: the expected value being tested.
   If you define an **expected** value you _must_ also define an **actual** value.
   If you define a **predicate**, 
   the _expected_ and _actual_ values will be passed as arguments to the _predicate_, 
