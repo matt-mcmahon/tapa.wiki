@@ -3,6 +3,7 @@
 An *Invariant* is an object with one or more of the following properties.
 
 * **message**, _string_: a description of the invariant being tested.
+  Will be included in the test results.
 
 * **[[predicate]]**, _function_: a function that returns `true` if the invariant holds.
   Will be passed _expected_ and/or _actual_, if one or both exist.
