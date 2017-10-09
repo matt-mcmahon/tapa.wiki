@@ -1,7 +1,8 @@
 ```
 Assert :: Object -> Invariant
 ```
-The [[assert]] function expects an [[invariant]] as it's only argument but accepts two alternate invocations.
+The [[assert]] function expects an Object that conforms to the [[invariant]] specification as it's only argument.
+It does allow for two alternate invocations:
 
 * `Assert :: String -> Invariant`
   This is the same as defining only the _message_ property on the object you pass to assert,
