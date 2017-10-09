@@ -4,6 +4,7 @@ An *Invariant* is an object with one or more of the following properties:
 
 * `predicate` _function_: a function that should return `true` if the invariant holds.
   If any value other than `true` is returned, Tapa will assume that the invariant failed.
+  For example, if your predicate function returns `1`, Tapa will report that the invariant failed.
 
   It will be passed to two arguments, `predicate(expected, actual)`, 
   if both the _expected_ and _actual_ values are defined;
