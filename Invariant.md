@@ -1,18 +1,10 @@
 An *Invariant* is an object with one or more of the following properties.
 
-* String `message` _string_: a description of the invariant being tested.
+* `message` _string_: a description of the invariant being tested.
 
-* [[predicate]]: a function that should return `true` if the invariant holds.
-  If any value other than `true` is returned, Tapa will assume that the invariant failed.
-  For example, if your predicate function returns `1`, Tapa will report that the invariant failed.
+* [[predicate]] _function_: a function that returns `true` if the invariant holds.
  
-* `actual` _any_: the actual value being tested.
-  Non-object values are treated literally, and can be any valid JavaScript value including `undefined`.
-  Unless a _predicate_ exists, objects (including Arrays, etc.) will be compared to the _expected_ value 
-  using [Ramda's _equals_ algorithm](http://ramdajs.com/docs/#equals).
-  If you omit both an _expected_ value and a _predicate_, 
-  then the invariant will hold unless the actual value is empty,
-  [according to Ramda's _isEmpty_ algorithm](http://ramdajs.com/docs/#isEmpty).
+* [[actual]] _any_: the actual value being tested.
 
 * `expected` _any_: the expected value being tested.
   If you define an **expected** value you _must_ also define an **actual** value.
