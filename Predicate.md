@@ -35,15 +35,15 @@ Invariant.of({
 
 If your assign only an _actual_ value (and not an _expected_ value or a _predicate_),
 then Tapa will assume that you just want to make sure the value is something rather than nothing.
-The test will pass unless the actual value is one of the following:
+The test will pass **unless** the actual value is one of the following:
 - `undefined`,
 - `null`,
 - `0`,
 - `false`,
 - `NaN`,
-- an empty object `{}`,
-- an empty array `[]`, or 
-- an empty string `''`.
+- an empty object, `{}`,
+- an empty array, `[]`, or 
+- an empty string, `''`.
 
 ## Return Value
 
