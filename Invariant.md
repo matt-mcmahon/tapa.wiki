@@ -1,3 +1,5 @@
+`invariant :: Object -> Invariant`
+
 An *Invariant* is an object with one or more of the following properties:
 
 * `message` _string_: a description of the invariant being tested.
