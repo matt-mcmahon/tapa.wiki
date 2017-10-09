@@ -1,20 +1,23 @@
-`invariant :: Object|String|Function -> Invariant`
+An *invariant* is an object which describes a condition that should be true.
+The invariant definition object should have one or more of the following properties:
 
-An *Invariant* is an object with one or more of the following properties.
-
-* **message**, _string_: a description of the invariant being tested.
+* `message {string}` -
+  Description of the invariant being tested.
   Will be included in the test results.
 
-* **[[predicate]]**, _function_: a function that returns `true` if the invariant holds.
-  Will function will receive _expected_ and/or _actual_, if one or both properties exist.
+* `predicate {function}` -
+  A function that returns `true` if the invariant holds.
+  See [[predicate]] for more information.
  
-* **[[actual]]**, _any_: the actual value being tested. 
+* `actual {any}` -
+  The actual value being tested. 
   This property is required if _expected_ exists.
 
-* **[[expected]]**, _any_: the expected value being tested.
+* `expected {any}` -
+  The expected value being tested.
   If this property is defined, you must also define _actual_.
 
-Properties are considered to exist if the object's `hasOwnProperty(propertyName)` method returns true.
+Properties are considered to exist if the object's `hasOwnProperty(propertyName)` method returns **true** for that _propertyName_.
 For example, the following Invariant holds if `shouldReturnUndefined()` returns `undefined`:
 
 ```js
@@ -25,10 +28,9 @@ invariant({
 ```
 
 
-## Signature
+## Overrides
 
-The `invariant` function takes an object that defines the conditions that must hold for the invariant to pass.
-There are two shortcut signatures:
+You may pass a _string_ or _[[predicate]]_ function as the only argument to invariant.
 
 * `invariant :: String -> Invariant`
   This is the same as defining only the _message_ property on your invariant object,
