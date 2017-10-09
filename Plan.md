@@ -53,9 +53,9 @@ Plan has the following type signature:
 plan :: String, Function -> Plan
 ```
 
-It an optional string _description_ of what's being tested, and a required function that implements your plan.
-
-It returns a new `iterable` of the type Plan, which is a list of each invariant you defined.
+It takes a string _description_ of what's being tested, 
+a function that implements the plan, 
+and returns an `iterable` of type Plan, which is a list of each invariant in the implementation function.
 
 [assert]: ./Assert.md
 [invariant]: ./Invariant.md
