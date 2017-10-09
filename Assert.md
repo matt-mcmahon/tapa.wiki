@@ -2,7 +2,8 @@
 Assert :: Object -> Invariant
 ```
 The __assert__ function expects an Object that conforms to the [[invariant]] specification as it's only argument.
-Each assertion function is specific to an [[Plan's|Plan]] instance, and is passed as the only argument to it's _implementation_ function. For example:
+Each assertion function is specific to an [[Plan's|Plan]] instance, and is passed as the only argument to that plan's _implementation_ function. 
+For example:
 
 ```js
 Plan('to test something', assert => {
@@ -14,7 +15,7 @@ Plan('to test something', assert => {
 })
 ```
 
-`assert => { /*...*/ }` is this plan's implementation, 
+The expression `assert => { /*...*/ }` is an arrow function that contains this plan's implementation,
 and the function it receives as it's `assert` argument applies to this plan specifically.
 
 
