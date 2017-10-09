@@ -45,10 +45,10 @@ There are two shortcut signatures:
 
 `Predicate :: [Expected, ] [Actual] => True|Any`
 
-A predicate is a function that should return **true** if the invariant holds.
-If your predicate returns `true`, Tapas will count the invariant as a passing test.
-If your predicate returns _anything other than `true`_, Tapas will count the invariant as failing
-and include details about the returned value in the report.
+A predicate is a function that should return **true** if the invariant holds, 
+and it will be counted as a passing test.
+If your predicate returns _anything other than `true`_, 
+Tapas will count the invariant as failing test and will print details about the returned value in the report.
 
 The properties you include in your invariant can change how the predicate function is invoked.
 
