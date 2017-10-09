@@ -26,7 +26,7 @@ Tapa is smart enough to guess your intention in these two cases:
    and it will compare them using [Ramda's _equals_ algorithm](http://ramdajs.com/docs/#equals).
    For example, the following invariant will pass because the two arrays are equivalent:
 
-   ```
+   ```js
    Invariant.of({ 
      actual: [1, 2, 3], 
      expected: [1, 2, 3]
