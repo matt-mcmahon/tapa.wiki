@@ -1,7 +1,7 @@
 A **Plan** is a list of instructions created by your test scripts.
 
-Plans work by building a test *environment*, using a magical [Assert] function provided by the library,
-and one or more [Invariant] objects which you define.
+Plans work by building a test *environment*, using a magical [[Assert]] function provided by the library,
+and one or more [[Invariant]] objects which you define.
 
 For example, given the following scripts:
 
@@ -41,7 +41,7 @@ plan('To test my.js', assert => {
 
 Each call to `assert` takes a single argument,
 an *object* which conforms to the [Invariant specification][invariant].
-*Tapa* records each call to ``assert`` by adding it to the plan's [Environment].
+*Tapa* records each call to ``assert`` by adding it to the plan.
 
 Finally, when you execute the `run` method on plan,
 *tapa* will process each invariant in the environment,
