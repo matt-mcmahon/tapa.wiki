@@ -1,6 +1,6 @@
 `Predicate :: [Expected], [Actual] => True|Any`
 
-A predicate is a function that takes one or more arguments and returns **true** if some condition holds, and **false** if it doesn't.
+A _predicate_ is a function that takes one or more arguments and returns **true** if some condition holds, and **false** if it doesn't.
 When given as a property of an [[Invariant]], Tapas will handle a predicate function intelligently:
 
 - **`predicate(expected, actual)`**
@@ -21,5 +21,5 @@ When given as a property of an [[Invariant]], Tapas will handle a predicate func
 If your predicate returns _anything other than **true**_, 
 then Tapas will count the invariant as a failing test.
 If your predicate functions `throws`, or if it returns an _Error_ object,
-then the invariant will fail,
-and Tapas will include the Error's details in the report.
+then the invariant will not only fail, 
+but Tapas will include the Error's details in the report.
