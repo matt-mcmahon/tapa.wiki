@@ -1,0 +1,2 @@
+The default [[predicate]] when only an [[actual]] value is defined on an invariant is the _isSomething_ predicate.
+This unary function returns **true** unless it's argument is one of the following: `undefined`, `null`, `0`, `false`, an empty object `{}`, an empty array `[]`, or an empty string `''`.
