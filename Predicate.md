@@ -18,7 +18,7 @@ When given as a property of an [[Invariant]], Tapas will handle a predicate func
 
 ## Return Value
 
-If your predicate returns _anything other than `true`_, 
+If your predicate returns _anything other than **true**_, 
 then Tapas will count the invariant as a failing test.
 If your predicate functions `throws`, or if it returns an _Error_ object,
 then the invariant will fail,
