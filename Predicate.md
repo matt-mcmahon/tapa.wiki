@@ -22,4 +22,4 @@ If your predicate returns _anything other than **true**_,
 then Tapas will count the invariant as a failing test.
 If your predicate functions `throws`, or if it returns an _Error_ object,
 then the invariant will not only fail, 
-but Tapas will include the Error's details in the report.
+but Tapas will print the error message as part of it's report.
