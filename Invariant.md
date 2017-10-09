@@ -48,7 +48,7 @@ There are two shortcut signatures:
 A predicate is a function that should return **true** if the invariant holds, 
 and it will be counted as a passing test.
 If your predicate returns _anything other than `true`_, 
-Tapas will count the invariant as failing test and will print details about the returned value in the report.
+Tapas will count the invariant as a failing test and will print details about the returned value in the report.
 
 The properties you include in your invariant can change how the predicate function is invoked.
 
