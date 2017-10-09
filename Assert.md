@@ -35,4 +35,4 @@ Assert :: Predicate -> Invariant
 ```
 This is the same as defining only the _predicate_ property on the object you pass to assert.
 This is a good option if you're testing something that can't be easily represented as a JavaScript value.
-If the predicate has a `name` property, it will be used in place of a message.
+If the predicate has a `name` property, it will be used in place of a message in the plan's report.
