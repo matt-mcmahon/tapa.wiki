@@ -1,7 +1,7 @@
 A **Plan** is a list of instructions created by your test scripts.
 
 Plans work by building a test *environment*, using a magical [Assert] function provided by the library,
-and one or more [Invariant] objects which you provide.
+and one or more [Invariant] objects which you define.
 
 For example, given the following scripts:
 
