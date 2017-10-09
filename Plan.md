@@ -58,8 +58,8 @@ a function that implements the plan,
 and returns an `iterable` of type Plan, which is a list of each invariant in the implementation function.
 
 [assert]: ./Assert
-[invariant]: ./Invariant.md
-[environment]: ./Environment.md
-[future]: ./Future.md
+[invariant]: ./Invariant
+[environment]: ./Environment
+[future]: ./Future
 
 [iterable]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#The_iterable_protocol
