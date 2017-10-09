@@ -9,9 +9,10 @@ An *Invariant* is an object with one or more of the following properties.
 * `actual` _any_: the actual value being tested. 
   This value is treated literally, and can be any valid JavaScript value including `undefined`.
   If an **expected** value is given, but not a **predicate**, 
-  then the actual and expected values are compared using Node's deep equal algorithm.
+  then the actual and expected values are compared using [Ramda's _equals_ algorithm]http://ramdajs.com/docs/#equals).
   If you omit both an expected value and a predicate, 
   then the invariant will hold unless the actual value is [[empty]].
+
 * `expected` _any_: the expected value being tested.
   If you define an **expected** value you _must_ also define an **actual** value.
   If you define a **predicate**, 
