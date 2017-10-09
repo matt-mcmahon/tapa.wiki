@@ -1,7 +1,10 @@
 An *Invariant* is an object with one or more of the following properties:
 
 * `message` _string_: a description of the invariant being tested.
-* `predicate` _function_: a function that returns `true` if the invariant holds.
+
+* `predicate` _function_: a function that should return `true` if the invariant holds.
+  If any value other than `true` is returned, Tapa will assume that the invariant failed.
+
   It will be passed to two arguments, `predicate(expected, actual)`, 
   if both the _expected_ and _actual_ values are defined;
   one argument, `predicate(actual)`, if only _actual_ is defined;
