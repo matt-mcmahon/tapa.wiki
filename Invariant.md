@@ -10,9 +10,6 @@ An *Invariant* is an object with one or more of the following properties.
 
 * **[[expected]]**, _any_: the expected value being tested.
   If you define an **expected** value you _must_ also define an **actual** value.
-  If you define a **predicate**, 
-  the _expected_ and _actual_ values will be passed as arguments to the _predicate_, 
-  in that order.
 
 Properties are considered to exist if the object's `hasOwnProperty(propertyName)` method returns true.
 For example, the following Invariant holds if `somefunc()` returns `undefined`:
