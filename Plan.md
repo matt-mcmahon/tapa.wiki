@@ -50,7 +50,7 @@ and return a JSON-compatible object that can be stored, printed to standard out,
 Plan has the following type signature:
 
 ```
-Plan.of :: String, Function -> Plan
+plan :: String, Function -> Plan
 ```
 
 It an optional string _description_ of what's being tested, and a required function that implements your plan.
