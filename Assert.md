@@ -1,7 +1,9 @@
 ```
 Assert :: Object -> Invariant
 ```
-The [[assert]] function expects an Object that conforms to the [[invariant]] specification as it's only argument.
+The __assert__ function expects an Object that conforms to the [[invariant]] specification as it's only argument.
+It's passed as the only argument to a [[Plan's|Plan]] _definition_ function.
+
 It does allow for two alternate invocations:
 
 * `Assert :: String -> Invariant`
