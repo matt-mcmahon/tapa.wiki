@@ -1,4 +1,4 @@
-An *Invariant* is an object with one or more of the following properties:
+An *Invariant* is an object with one or more of the following properties.
 
 * `message` _string_: a description of the invariant being tested.
 
@@ -22,6 +22,12 @@ An *Invariant* is an object with one or more of the following properties:
   If you define a **predicate**, 
   the expected and actual values will be passed as arguments to the predicate, 
   in that order.
+
+Properties are considered to exist if the object's `hasOwnProperty(propertyName)` method returns true.
+This means that given `invariant({ actual: undefined })`,
+Tapas will consider `undefined` to be the literal value of `actual`, 
+and will compare it to `expected` and/or pass it to the predicate pass it to the `predicate` function.
+
 
 # Signature
 
