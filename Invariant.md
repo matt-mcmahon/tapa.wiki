@@ -23,3 +23,15 @@ An *Invariant* is an object with one or more of the following properties:
 `invariant :: Object|String|Function -> Invariant`
 
 The `invariant` function takes an object that defines the conditions that must hold for the invariant to pass.
+There are two shortcut signatures:
+
+* `invariant :: String -> Invariant`
+  Will create a comment-style invariant.
+  Comments are not counted as passing/failing invariants, and are simply added to the [[report]].
+
+* `invariant :: Predicate -> Invariant`
+  If a test doesn't have a good value to use as the actual value, 
+  you can pass a simple function that will be invoked when the plan is executed.
+  No arguments will be passed to the predicate.
+  If it returns true, then the invariant passes.
+  If it returns any other value, then the invariant fails.
